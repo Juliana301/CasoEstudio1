@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PrograAvanzadaWeb\\CasoEstudio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A947558A-2AA6-4356-A3C7-4F8F41864263}|APW.Minimal\\APW.Minimal.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.minimal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A947558A-2AA6-4356-A3C7-4F8F41864263}|APW.Minimal\\APW.Minimal.csproj|solutionrelative:apw.minimal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E27670D-6577-412E-A4B0-B4E1B7CD9833}|APW.Web\\APW.Web.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.web\\views\\food\\index.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E27670D-6577-412E-A4B0-B4E1B7CD9833}|APW.Web\\APW.Web.csproj|solutionrelative:apw.web\\views\\food\\index.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E27670D-6577-412E-A4B0-B4E1B7CD9833}|APW.Web\\APW.Web.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.web\\models\\foodviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E27670D-6577-412E-A4B0-B4E1B7CD9833}|APW.Web\\APW.Web.csproj|solutionrelative:apw.web\\models\\foodviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E27670D-6577-412E-A4B0-B4E1B7CD9833}|APW.Web\\APW.Web.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.web\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E27670D-6577-412E-A4B0-B4E1B7CD9833}|APW.Web\\APW.Web.csproj|solutionrelative:apw.web\\controllers\\foodcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E27670D-6577-412E-A4B0-B4E1B7CD9833}|APW.Web\\APW.Web.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.web\\controllers\\apwcontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E27670D-6577-412E-A4B0-B4E1B7CD9833}|APW.Web\\APW.Web.csproj|solutionrelative:apw.web\\controllers\\apwcontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3DBDFE-5B81-4148-9DC1-AEB0B829D83A}|APW.Models\\APW.Models.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.models\\complexobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C3DBDFE-5B81-4148-9DC1-AEB0B829D83A}|APW.Models\\APW.Models.csproj|solutionrelative:apw.models\\complexobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D1A406-339A-4954-9808-D0B10E34961F}|APW.Data\\APW.Data.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.data\\mssql\\fooddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3D1A406-339A-4954-9808-D0B10E34961F}|APW.Data\\APW.Data.csproj|solutionrelative:apw.data\\mssql\\fooddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D1A406-339A-4954-9808-D0B10E34961F}|APW.Data\\APW.Data.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3D1A406-339A-4954-9808-D0B10E34961F}|APW.Data\\APW.Data.csproj|solutionrelative:apw.data\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C3DBDFE-5B81-4148-9DC1-AEB0B829D83A}|APW.Models\\APW.Models.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.models\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C3DBDFE-5B81-4148-9DC1-AEB0B829D83A}|APW.Models\\APW.Models.csproj|solutionrelative:apw.models\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4934CA91-E697-4B9C-A91F-2F083DF17957}|APW.Business\\APW.Business.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.business\\foodbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4934CA91-E697-4B9C-A91F-2F083DF17957}|APW.Business\\APW.Business.csproj|solutionrelative:apw.business\\foodbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB03C5F5-3AE5-4F1B-BC59-9C6255DFF564}|APW.Architecture\\APW.Architecture.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.architecture\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB03C5F5-3AE5-4F1B-BC59-9C6255DFF564}|APW.Architecture\\APW.Architecture.csproj|solutionrelative:apw.architecture\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9982426F-2D35-451C-A203-EC339B11E333}|APW.API\\APW.API.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.api\\controllers\\foodapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9982426F-2D35-451C-A203-EC339B11E333}|APW.API\\APW.API.csproj|solutionrelative:apw.api\\controllers\\foodapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9982426F-2D35-451C-A203-EC339B11E333}|APW.API\\APW.API.csproj|c:\\prograavanzadaweb\\casoestudio\\apw.api\\controllers\\apicontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9982426F-2D35-451C-A203-EC339B11E333}|APW.API\\APW.API.csproj|solutionrelative:apw.api\\controllers\\apicontrollerbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Minimal\\Class1.cs",
+              "RelativeDocumentMoniker": "APW.Minimal\\Class1.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Minimal\\Class1.cs",
+              "RelativeToolTip": "APW.Minimal\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:30:08.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Web\\Views\\Food\\Index.cs",
+              "RelativeDocumentMoniker": "APW.Web\\Views\\Food\\Index.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Web\\Views\\Food\\Index.cs",
+              "RelativeToolTip": "APW.Web\\Views\\Food\\Index.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:28:33.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FoodViewModel.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Web\\Models\\FoodViewModel.cs",
+              "RelativeDocumentMoniker": "APW.Web\\Models\\FoodViewModel.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Web\\Models\\FoodViewModel.cs",
+              "RelativeToolTip": "APW.Web\\Models\\FoodViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:27:59.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FoodController.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Web\\Controllers\\FoodController.cs",
+              "RelativeDocumentMoniker": "APW.Web\\Controllers\\FoodController.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Web\\Controllers\\FoodController.cs",
+              "RelativeToolTip": "APW.Web\\Controllers\\FoodController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:27:38.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "APWControllerBase.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Web\\Controllers\\APWControllerBase.cs",
+              "RelativeDocumentMoniker": "APW.Web\\Controllers\\APWControllerBase.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Web\\Controllers\\APWControllerBase.cs",
+              "RelativeToolTip": "APW.Web\\Controllers\\APWControllerBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:27:15.102Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ComplexObject.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Models\\ComplexObject.cs",
+              "RelativeDocumentMoniker": "APW.Models\\ComplexObject.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Models\\ComplexObject.cs",
+              "RelativeToolTip": "APW.Models\\ComplexObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:25:50.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FoodDbContext.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Data\\MSSQL\\FoodDbContext.cs",
+              "RelativeDocumentMoniker": "APW.Data\\MSSQL\\FoodDbContext.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Data\\MSSQL\\FoodDbContext.cs",
+              "RelativeToolTip": "APW.Data\\MSSQL\\FoodDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:24:13.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Models\\Class1.cs",
+              "RelativeDocumentMoniker": "APW.Models\\Class1.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Models\\Class1.cs",
+              "RelativeToolTip": "APW.Models\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T04:01:04.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Data\\Class1.cs",
+              "RelativeDocumentMoniker": "APW.Data\\Class1.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Data\\Class1.cs",
+              "RelativeToolTip": "APW.Data\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T03:59:26.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FoodBusiness.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Business\\FoodBusiness.cs",
+              "RelativeDocumentMoniker": "APW.Business\\FoodBusiness.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Business\\FoodBusiness.cs",
+              "RelativeToolTip": "APW.Business\\FoodBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T03:58:25.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Architecture\\Class1.cs",
+              "RelativeDocumentMoniker": "APW.Architecture\\Class1.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.Architecture\\Class1.cs",
+              "RelativeToolTip": "APW.Architecture\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T03:52:06.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FoodApiController.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.API\\Controllers\\FoodApiController.cs",
+              "RelativeDocumentMoniker": "APW.API\\Controllers\\FoodApiController.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.API\\Controllers\\FoodApiController.cs",
+              "RelativeToolTip": "APW.API\\Controllers\\FoodApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T03:45:50.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApiControllerBase.cs",
+              "DocumentMoniker": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.API\\Controllers\\ApiControllerBase.cs",
+              "RelativeDocumentMoniker": "APW.API\\Controllers\\ApiControllerBase.cs",
+              "ToolTip": "C:\\PrograAvanzadaWeb\\CasoEstudio\\APW.API\\Controllers\\ApiControllerBase.cs",
+              "RelativeToolTip": "APW.API\\Controllers\\ApiControllerBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T03:39:29.99Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
